@@ -1,0 +1,10 @@
+torch
+transformers>=4.46
+datasets>=3.0
+evaluate
+accelerate
+bitsandbytes
+scikit-learn
+pandas
+matplotlib
+sentence-transformers

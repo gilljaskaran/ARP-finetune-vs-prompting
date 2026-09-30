@@ -1,0 +1,5 @@
+timestamp,dataset,method,model,n_train,n_test,eval_set,accuracy,macro_f1,train_gpu_seconds,infer_gpu_seconds,sec_per_1k_preds,batch_size,max_length,epochs_run,peak_gpu_mem_gb,avg_prompt_tokens,avg_output_tokens,unparsed,gpu,seed,notes
+2026-09-30T12:16:00,imdb,fine-tune (sanity),distilbert-base-uncased,2000,500,,0.854,0.8539,14.51,0.9,1.8,64,,,,,,,Tesla T4,42,"1 epoch, max_len 256, sanity check only"
+2026-09-30T12:17:51,imdb,zero-shot (sanity),Qwen/Qwen2.5-1.5B-Instruct,0,50,,0.92,0.9199,,9.26,185.2,1,,,,282.0,2.0,0.0,Tesla T4,42,"4-bit nf4, greedy, first 2000 chars, sanity check only"
+2026-09-30T12:28:19,imdb,fine-tune (sanity),distilbert-base-uncased,2000,500,,0.868,0.868,14.46,0.98,1.96,64,,,,,,,Tesla T4,42,"1 epoch, max_len 256, sanity check only"
+2026-09-30T12:34:07,imdb,zero-shot (sanity),meta-llama/Llama-3.1-8B-Instruct,0,50,,0.92,0.9199,,26.86,537.2,1,,,,287.0,2.0,0.0,Tesla T4,42,"4-bit nf4, greedy, first 2000 chars, sanity check only"
