@@ -3,3 +3,25 @@ timestamp,dataset,method,model,n_train,n_test,eval_set,accuracy,macro_f1,train_g
 2026-09-30T12:17:51,imdb,zero-shot (sanity),Qwen/Qwen2.5-1.5B-Instruct,0,50,,0.92,0.9199,,9.26,185.2,1,,,,282.0,2.0,0.0,Tesla T4,42,"4-bit nf4, greedy, first 2000 chars, sanity check only"
 2026-09-30T12:28:19,imdb,fine-tune (sanity),distilbert-base-uncased,2000,500,,0.868,0.868,14.46,0.98,1.96,64,,,,,,,Tesla T4,42,"1 epoch, max_len 256, sanity check only"
 2026-09-30T12:34:07,imdb,zero-shot (sanity),meta-llama/Llama-3.1-8B-Instruct,0,50,,0.92,0.9199,,26.86,537.2,1,,,,287.0,2.0,0.0,Tesla T4,42,"4-bit nf4, greedy, first 2000 chars, sanity check only"
+2026-10-09T00:50:58,ag_news,fine-tune,distilbert-base-uncased,108000,7600,full test,0.9458,0.9458,940.58,8.584,1.129,64,128,3.0,0.56,,,,Tesla T4,42,best val macro-F1 0.9444
+2026-10-09T00:51:01,ag_news,fine-tune,distilbert-base-uncased,108000,2000,llm subset,0.938,0.9389,940.58,1.973,0.986,64,128,3.0,0.56,,,,Tesla T4,42,
+2026-10-09T00:51:21,ag_news,fine-tune,distilbert-base-uncased,108000,2000,llm subset,0.938,0.9389,940.58,17.976,8.988,1,128,3.0,0.39,,,,Tesla T4,42,
+2026-10-09T01:10:47,imdb,fine-tune,distilbert-base-uncased,22500,25000,full test,0.9297,0.9297,990.37,135.24,5.41,64,512,3.0,1.1,,,,Tesla T4,42,best val macro-F1 0.9288
+2026-10-09T01:10:59,imdb,fine-tune,distilbert-base-uncased,22500,2000,llm subset,0.928,0.928,990.37,10.819,5.41,64,512,3.0,1.1,,,,Tesla T4,42,
+2026-10-09T01:11:16,imdb,fine-tune,distilbert-base-uncased,22500,2000,llm subset,0.928,0.928,990.37,16.855,8.428,1,512,3.0,0.39,,,,Tesla T4,42,
+2026-10-09T01:17:32,banking77,fine-tune,roberta-base,9002,3080,full test,0.9276,0.9274,362.18,1.926,0.625,64,64,8.0,0.81,,,,Tesla T4,42,best val macro-F1 0.9313
+2026-10-09T01:17:35,banking77,fine-tune,roberta-base,9002,2000,llm subset,0.9285,0.9271,362.18,1.26,0.63,64,64,8.0,0.81,,,,Tesla T4,42,
+2026-10-09T01:18:08,banking77,fine-tune,roberta-base,9002,2000,llm subset,0.9285,0.9271,362.18,31.805,15.902,1,64,8.0,0.71,,,,Tesla T4,42,
+2026-10-09T02:10:11,ag_news,fine-tune,roberta-base,108000,7600,full test,0.9513,0.9513,1711.49,11.922,1.569,64,128,3.0,0.9,,,,Tesla T4,42,best val macro-F1 0.9480
+2026-10-09T02:10:16,ag_news,fine-tune,roberta-base,108000,2000,llm subset,0.944,0.9447,1711.49,3.226,1.613,64,128,3.0,0.9,,,,Tesla T4,42,
+2026-10-09T02:10:47,ag_news,fine-tune,roberta-base,108000,2000,llm subset,0.944,0.9447,1711.49,30.002,15.001,1,128,3.0,0.72,,,,Tesla T4,42,
+2026-10-09T02:42:10,imdb,fine-tune,roberta-base,22500,25000,full test,0.9544,0.9544,1666.98,187.579,7.503,64,512,3.0,1.49,,,,Tesla T4,42,best val macro-F1 0.9488
+2026-10-09T02:42:25,imdb,fine-tune,roberta-base,22500,2000,llm subset,0.96,0.96,1666.98,14.783,7.391,64,512,3.0,1.49,,,,Tesla T4,42,
+2026-10-09T02:42:57,imdb,fine-tune,roberta-base,22500,2000,llm subset,0.96,0.96,1666.98,30.64,15.32,1,512,3.0,0.73,,,,Tesla T4,42,
+2026-10-09T02:45:58,banking77,fine-tune (small data),distilbert-base-uncased,100,3080,full test,0.1039,0.0793,120.62,1.701,0.552,64,64,15.0,0.47,,,,Tesla T4,42,best val macro-F1 0.0904
+2026-10-09T02:48:42,banking77,fine-tune (small data),distilbert-base-uncased,500,3080,full test,0.5984,0.5796,155.08,1.123,0.365,64,64,15.0,0.47,,,,Tesla T4,42,best val macro-F1 0.6077
+2026-10-09T02:51:46,banking77,fine-tune (small data),distilbert-base-uncased,1000,3080,full test,0.7906,0.7823,172.27,1.85,0.601,64,64,15.0,0.47,,,,Tesla T4,42,best val macro-F1 0.7804
+2026-10-09T02:55:00,ag_news,fine-tune (small data),distilbert-base-uncased,100,7600,full test,0.8647,0.8646,145.56,8.007,1.054,64,128,8.0,0.56,,,,Tesla T4,42,best val macro-F1 0.8715
+2026-10-09T02:57:25,ag_news,fine-tune (small data),distilbert-base-uncased,500,7600,full test,0.8887,0.8888,120.55,7.664,1.008,64,128,7.0,0.56,,,,Tesla T4,42,best val macro-F1 0.8921
+2026-10-09T03:00:08,ag_news,fine-tune (small data),distilbert-base-uncased,1000,7600,full test,0.8913,0.8911,136.98,8.545,1.124,64,128,7.0,0.56,,,,Tesla T4,42,best val macro-F1 0.8946
+2026-10-09T03:06:43,imdb,fine-tune (small data),distilbert-base-uncased,100,25000,full test,0.7933,0.7933,268.66,115.496,4.62,64,512,14.0,1.1,,,,Tesla T4,42,best val macro-F1 0.8056
