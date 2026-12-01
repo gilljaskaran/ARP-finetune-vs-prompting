@@ -1,0 +1,8 @@
+{
+ "distilbert|ag_news": 5e-05,
+ "distilbert|banking77": 3e-05,
+ "distilbert|imdb": 2e-05,
+ "roberta|ag_news": 3e-05,
+ "roberta|banking77": 2e-05,
+ "roberta|imdb": 1e-05
+}
