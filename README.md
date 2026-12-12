@@ -19,7 +19,7 @@ notebooks/   Colab notebooks, one per phase
 results/     results.csv (every evaluation appends one row), learning-rate search, final summaries
 notes/       setup note, dataset summary, EDA plot, chosen learning rates, evaluation subset indices
 figures/     report figures and the script that draws them (make_figures.py)
-docs/        Term 1 final report and the combined Milestones 1-3 report (PDF)
+docs/        Term 1 final report and milestone reports (PDF and Word)
 ```
 
 Data splits live on Google Drive (`MyDrive/ARP-finetune-vs-prompting/data`), not in the repository.
@@ -65,8 +65,18 @@ Accuracy · GPU-seconds per 1,000 predictions. Raw numbers: `results/prompt_dev.
 
 ## Reports
 
-- `docs/ARP_Final_Report_Jaskaran_Singh.pdf`: Term 1 final report
-- `docs/Milestones_1-3_Jaskaran_Singh.pdf`: combined Milestones 1, 2 and 3
+| Report | Files |
+| --- | --- |
+| Term 1 final report (Dec 11, 2026) | `docs/ARP_Final_Report_Jaskaran_Singh.pdf` / `.docx` |
+| Combined Milestones 1, 2 and 3 (Dec 11, 2026) | `docs/Milestones_1-3_Jaskaran_Singh.pdf` / `.docx` |
+| Milestones 1 and 2 (Nov 24, 2026) | `docs/Milestones_1-2_Jaskaran_Singh.pdf` |
+
+## Next term (ARP2)
+
+1. Run zero-shot, few-shot and chain-of-thought prompting on the 2,000-example test subsets (`03_prompting.ipynb`, sections 9-10)
+2. One-at-a-time latency runs and full cost / break-even tables
+3. Decision rule from number of classes, labelled-data size and serving mode, tested on TREC
+4. Confidence intervals, McNemar's tests, error analysis and the final thesis
 
 ## How to run
 
