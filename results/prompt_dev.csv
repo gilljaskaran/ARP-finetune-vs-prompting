@@ -1,0 +1,10 @@
+timestamp,dataset,method,model,n_train,n_test,eval_set,accuracy,macro_f1,train_gpu_seconds,infer_gpu_seconds,sec_per_1k_preds,batch_size,max_length,epochs_run,peak_gpu_mem_gb,avg_prompt_tokens,avg_output_tokens,unparsed,gpu,seed,notes
+2026-12-12T02:23:18,banking77,zero-shot,meta-llama/Llama-3.1-8B-Instruct,0,40,validation,0.325,0.1429,0,18.557,463.925,16,64,,9.03,462,4.0,0,Tesla T4,42,"4-bit nf4, greedy"
+2026-12-12T02:23:54,banking77,few-shot,meta-llama/Llama-3.1-8B-Instruct,9002,40,validation,0.925,0.3939,1.87,32.95,823.75,16,64,,12.35,661,4.0,0,Tesla T4,42,"4-bit nf4, greedy; k=8 similar examples"
+2026-12-12T02:25:29,banking77,chain-of-thought,meta-llama/Llama-3.1-8B-Instruct,0,40,validation,0.4,0.1494,0,88.272,2206.8,8,64,,7.75,480,70.2,0,Tesla T4,42,"4-bit nf4, greedy"
+2026-12-12T02:25:37,ag_news,zero-shot,meta-llama/Llama-3.1-8B-Instruct,0,40,validation,0.8,0.7639,0,6.893,172.325,16,128,,6.91,137,1.2,0,Tesla T4,42,"4-bit nf4, greedy"
+2026-12-12T02:27:25,ag_news,few-shot,meta-llama/Llama-3.1-8B-Instruct,108000,40,validation,1.0,1.0,72.37,34.995,874.875,16,128,,11.95,624,1.4,0,Tesla T4,42,"4-bit nf4, greedy; k=8 similar examples"
+2026-12-12T02:28:26,ag_news,chain-of-thought,meta-llama/Llama-3.1-8B-Instruct,0,40,validation,0.925,0.9245,0,56.482,1412.05,8,128,,6.89,155,57.6,0,Tesla T4,42,"4-bit nf4, greedy"
+2026-12-12T02:28:41,imdb,zero-shot,meta-llama/Llama-3.1-8B-Instruct,0,40,validation,0.95,0.9467,0,14.423,360.575,8,400,,7.82,326,1.0,0,Tesla T4,42,"4-bit nf4, greedy"
+2026-12-12T02:30:17,imdb,few-shot,meta-llama/Llama-3.1-8B-Instruct,22500,40,validation,0.95,0.9467,48.78,45.897,1147.425,8,400,,11.5,931,1.0,0,Tesla T4,42,"4-bit nf4, greedy; k=4 similar examples"
+2026-12-12T02:32:18,imdb,chain-of-thought,meta-llama/Llama-3.1-8B-Instruct,0,40,validation,0.975,0.973,0,115.263,2881.575,4,400,,7.16,344,69.1,0,Tesla T4,42,"4-bit nf4, greedy"

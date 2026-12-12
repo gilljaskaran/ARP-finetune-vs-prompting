@@ -18,6 +18,8 @@ on three datasets of different difficulty: IMDB (2 classes), AG News (4) and Ban
 notebooks/   Colab notebooks, one per phase
 results/     results.csv (every evaluation appends one row), learning-rate search, final summaries
 notes/       setup note, dataset summary, EDA plot, chosen learning rates, evaluation subset indices
+figures/     report figures and the script that draws them (make_figures.py)
+docs/        Term 1 final report and the combined Milestones 1-3 report (PDF)
 ```
 
 Data splits live on Google Drive (`MyDrive/ARP-finetune-vs-prompting/data`), not in the repository.
@@ -29,7 +31,7 @@ Data splits live on Google Drive (`MyDrive/ARP-finetune-vs-prompting/data`), not
 | `01_setup_data_sanity.ipynb` | Phase 1: environment, data splits, EDA, results logger, sanity runs of both branches | Done (Sep 30) |
 | `02_finetuning.ipynb` | Phase 2: first DistilBERT and RoBERTa baselines with default learning rates, plus small-data runs | Done (Oct 9) |
 | `02b_tuning_seeds.ipynb` | Phase 2: learning-rate search on validation data, then the best setting with 3 seeds | Done (Dec 1) |
-| `03_prompting.ipynb` | Phase 3: Llama 3.1 8B zero-shot, few-shot (similar examples), chain-of-thought | Next |
+| `03_prompting.ipynb` | Phase 3: Llama 3.1 8B zero-shot, few-shot (similar examples), chain-of-thought | Prompt check done (Dec 11); main runs next term |
 
 ## Results so far: fine-tuning (full test set, mean ± standard deviation over seeds 42, 13, 7)
 
@@ -48,6 +50,23 @@ Cost (GPU-seconds per 1,000 predictions on the 2,000-example evaluation subset, 
 | IMDB | 4.72 / 9.8 | 9.01 / 18.0 |
 
 Full per-run numbers: `results/02b_tuned_18runs.csv`. Details in `results/summary_02b.md`.
+
+## Prompting check (validation data, 40 examples per dataset)
+
+Before any test-set runs, each prompting method was checked on 40 validation examples per dataset. All 360 answers matched a valid label. These are early signals only (about ±10 to 15 points with 40 examples).
+
+| Dataset | Zero-shot | Few-shot | Chain-of-thought |
+| --- | --- | --- | --- |
+| Banking77 | 32.5% · 464 s | 92.5% · 824 s | 40.0% · 2,207 s |
+| AG News | 80.0% · 172 s | 100.0% · 875 s | 92.5% · 1,412 s |
+| IMDB | 95.0% · 361 s | 95.0% · 1,147 s | 97.5% · 2,882 s |
+
+Accuracy · GPU-seconds per 1,000 predictions. Raw numbers: `results/prompt_dev.csv`.
+
+## Reports
+
+- `docs/ARP_Final_Report_Jaskaran_Singh.pdf`: Term 1 final report
+- `docs/Milestones_1-3_Jaskaran_Singh.pdf`: combined Milestones 1, 2 and 3
 
 ## How to run
 
